@@ -36,5 +36,5 @@ Für weitere Fragen oder Anregungen könnt ihr mich gerne kontaktieren:
 
 - **Name:** Majd Almotaem
 - **E-Mail:** [majdalmotaem1998@gmail.com]
-- **LinkedIn:** [https://www.linkedin.com/in/majd-almotaem-5105b4266/]
+- **LinkedIn:** [www.linkedin.com/in/majd-almotaem-5105b4266/]
 
