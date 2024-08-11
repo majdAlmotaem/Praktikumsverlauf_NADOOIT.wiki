@@ -13,6 +13,7 @@ Dieses Repository dokumentiert meine Erfahrungen, Herausforderungen und Lösunge
 ## Einträge
 
 **Aufgaben:**
+- Gather acc mit Google calender verbinden
 - Briefcase Tutorial https://docs.beeware.org/en/latest/
 - Toga Tutorial https://toga.readthedocs.io/en/stable/tutorial/tutorial-0.html
 - Entwicklung eines [Stempeluhr-Programms mit grafischer Benutzeroberfläche (GUI)](https://github.com/majdAlmotaem/Stempeluhr)
