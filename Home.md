@@ -4,15 +4,14 @@ Dieses Repository dokumentiert meine Erfahrungen, Herausforderungen und Lösunge
 
 ## Inhalt
 
-- [Einträge](#einträge)
+- [Aufgaben](#aufgaben)
 - [Probleme & Lösungen](#probleme-&-lösungen)
 - [Wichtige Lernressourcen](#wichtige-lernressourcen)
 - [Kontakt](#kontakt)
 
 
-## Einträge
+## Aufgaben
 
-**Aufgaben:**
 - Gather acc mit Google calender verbinden
 - Briefcase Tutorial https://docs.beeware.org/en/latest/
 - Toga Tutorial https://toga.readthedocs.io/en/stable/tutorial/tutorial-0.html
