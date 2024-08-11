@@ -14,7 +14,9 @@ Dieses Repository dokumentiert meine Erfahrungen, Herausforderungen und Lösunge
 
 **Aufgaben:**
 - Briefcase Tutorial https://docs.beeware.org/en/latest/
-- Stempeluhr programm scheiben mit GUI
+- Toga Tutorial https://toga.readthedocs.io/en/stable/tutorial/tutorial-0.html
+- Entwicklung eines [Stempeluhr-Programms mit grafischer Benutzeroberfläche (GUI)](https://github.com/majdAlmotaem/Stempeluhr)
+
 
 
 ## Probleme & Lösungen
