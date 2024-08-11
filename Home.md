@@ -20,7 +20,6 @@ Dieses Repository dokumentiert meine Erfahrungen, Herausforderungen und Lösunge
 ## Probleme & Lösungen
 
 - Android Package kann nicht installiert werden (wegen Administratorrechte)
-    ![image](https://github.com/user-attachments/assets/6b55a4c4-3de6-4c13-ac7a-3778dc456bb6)
     - Lösung: das Problem an It-Abteilung weiterleiten.  
 
 
