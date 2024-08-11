@@ -6,7 +6,7 @@ Dieses Repository dokumentiert meine Erfahrungen, Herausforderungen und Lösunge
 
 - [Aufgaben](#aufgaben)
 - [Probleme & Lösungen](#probleme-&-lösungen)
-- [Wichtige Lernressourcen](#wichtige-lernressourcen)
+- [Nützliche Ressourcen](#nützliche-ressourcen)
 - [Kontakt](#kontakt)
 
 
@@ -25,7 +25,7 @@ Dieses Repository dokumentiert meine Erfahrungen, Herausforderungen und Lösunge
     - Lösung: das Problem an It-Abteilung weiterleiten.  
 
 
-## Wichtige Lernressourcen
+## Nützliche Ressourcen
 
 - (https://libp2p.io/): an open source project for building network applications free from runtime and address services.
 - (https://www.perplexity.ai/): Bei Perplexity AI handelt es sich um einen KI-Chat, der wie eine Suchmaschine funktioniert.
