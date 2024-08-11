@@ -32,11 +32,5 @@ Dieses Repository dokumentiert meine Erfahrungen, Herausforderungen und Lösunge
 - (https://www.perplexity.ai/): Bei Perplexity AI handelt es sich um einen KI-Chat, der wie eine Suchmaschine funktioniert.
 - (https://example.com): Beschreibung der Ressource
 
-## Kontakt
 
-Für weitere Fragen oder Anregungen könnt ihr mich gerne kontaktieren:
-
-- **Name:** Majd Almotaem
-- **E-Mail:** [majdalmotaem1998@gmail.com]
-- **LinkedIn:** [linkedin.com/in/majd-almotaem-5105b4266/]
 
